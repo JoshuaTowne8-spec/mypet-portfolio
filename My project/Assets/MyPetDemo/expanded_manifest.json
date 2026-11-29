@@ -1,0 +1,1298 @@
+{
+  "blend": "C:\\Users\\thejo\\Desktop\\studio\\mypet\\artifacts\\retarget\\pet24\\MyPet_Cat_Expanded_Actions.blend",
+  "fbx": "C:\\Users\\thejo\\Desktop\\studio\\mypet\\My project\\Assets\\MyPetDemo\\MyPet_Cat_Expanded_Actions.fbx",
+  "rig": "Animalia_Fitted_Cat_Rig",
+  "mesh": "Target_Cat_Mesh",
+  "bone_count": 105,
+  "vertex_count": 964940,
+  "actions": [
+    {
+      "id": 1,
+      "label": "Natural Stand",
+      "category": "Daily Poses",
+      "variant": "Balanced stand",
+      "loop": true,
+      "action": "MyPet_01_Natural_Stand",
+      "return_to_stand": false,
+      "frames": 151,
+      "fps": 60,
+      "sources": [
+        "Stand_00-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Stand_00",
+          1,
+          151
+        ]
+      ]
+    },
+    {
+      "id": 2,
+      "label": "Lying Down",
+      "category": "Daily Poses",
+      "variant": "Gentle lie down",
+      "loop": false,
+      "action": "MyPet_02_Lying_Down",
+      "return_to_stand": false,
+      "frames": 338,
+      "fps": 60,
+      "sources": [
+        "Trans_Stand_To_Sitting-IP.FBX",
+        "Trans_Sitting_To_Lying-IP.FBX",
+        "Lying_00-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Trans_Stand_To_Sitting",
+          1,
+          101
+        ],
+        [
+          "Trans_Sitting_To_Lying",
+          1,
+          141
+        ],
+        [
+          "Lying_00",
+          1,
+          80
+        ]
+      ]
+    },
+    {
+      "id": 3,
+      "label": "Sleeping",
+      "category": "Daily Poses",
+      "variant": "Curled sleep",
+      "loop": true,
+      "action": "MyPet_03_Sleeping",
+      "return_to_stand": false,
+      "frames": 101,
+      "fps": 60,
+      "sources": [
+        "Sleeping_V1_01-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Sleeping_V1_01",
+          1,
+          101
+        ]
+      ]
+    },
+    {
+      "id": 4,
+      "label": "Walking",
+      "category": "Daily Poses",
+      "variant": "Natural walk",
+      "loop": true,
+      "action": "MyPet_04_Walking",
+      "return_to_stand": false,
+      "frames": 71,
+      "fps": 60,
+      "sources": [
+        "Loco_Walk-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Loco_Walk",
+          1,
+          71
+        ]
+      ]
+    },
+    {
+      "id": 5,
+      "label": "Running",
+      "category": "Daily Poses",
+      "variant": "Natural run",
+      "loop": true,
+      "action": "MyPet_05_Running",
+      "return_to_stand": false,
+      "frames": 79,
+      "fps": 60,
+      "sources": [
+        "Loco_Run-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Loco_Run",
+          1,
+          79
+        ]
+      ]
+    },
+    {
+      "id": 6,
+      "label": "Jumping",
+      "category": "Daily Poses",
+      "variant": "Standing jump",
+      "loop": false,
+      "action": "MyPet_06_Jumping",
+      "return_to_stand": true,
+      "frames": 86,
+      "fps": 60,
+      "sources": [
+        "Jump_Stand-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Jump_Stand",
+          1,
+          86
+        ]
+      ]
+    },
+    {
+      "id": 7,
+      "label": "Name Response",
+      "category": "Attention & Interaction",
+      "variant": "Head turn",
+      "loop": false,
+      "action": "MyPet_07_Name_Response",
+      "return_to_stand": true,
+      "frames": 101,
+      "fps": 60,
+      "sources": [
+        "Stand_03_LookAround-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Stand_03_LookAround",
+          1,
+          101
+        ]
+      ]
+    },
+    {
+      "id": 8,
+      "label": "Directional Attention",
+      "category": "Attention & Interaction",
+      "variant": "Look around",
+      "loop": true,
+      "action": "MyPet_08_Directional_Attention",
+      "return_to_stand": false,
+      "frames": 401,
+      "fps": 60,
+      "sources": [
+        "Stand_03_LookAround-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Stand_03_LookAround",
+          1,
+          401
+        ]
+      ]
+    },
+    {
+      "id": 9,
+      "label": "Approach → Listening",
+      "category": "Attention & Interaction",
+      "variant": "Walk and attend",
+      "loop": false,
+      "action": "MyPet_09_Approach___Listening",
+      "return_to_stand": false,
+      "frames": 328,
+      "fps": 60,
+      "sources": [
+        "Trans_WalkStart-IP.FBX",
+        "Loco_Walk-IP.FBX",
+        "Trans_WalkEnd-IP.FBX",
+        "Stand_03_LookAround-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Trans_WalkStart",
+          1,
+          61
+        ],
+        [
+          "Loco_Walk",
+          1,
+          71
+        ],
+        [
+          "Trans_WalkEnd",
+          1,
+          71
+        ],
+        [
+          "Stand_03_LookAround",
+          1,
+          101
+        ]
+      ]
+    },
+    {
+      "id": 10,
+      "label": "Welcome Home",
+      "category": "Proactive Moments",
+      "variant": "Excited greet",
+      "loop": false,
+      "action": "MyPet_10_Welcome_Home",
+      "return_to_stand": true,
+      "frames": 241,
+      "fps": 60,
+      "sources": [
+        "Loco_Run-IP.FBX",
+        "Jump_Stand-IP.FBX",
+        "Stand_00-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Loco_Run",
+          1,
+          79
+        ],
+        [
+          "Jump_Stand",
+          1,
+          86
+        ],
+        [
+          "Stand_00",
+          1,
+          60
+        ]
+      ]
+    },
+    {
+      "id": 11,
+      "label": "Quiet Companion",
+      "category": "Proactive Moments",
+      "variant": "Sit nearby",
+      "loop": false,
+      "action": "MyPet_11_Quiet_Companion",
+      "return_to_stand": false,
+      "frames": 229,
+      "fps": 60,
+      "sources": [
+        "Trans_Stand_To_Sitting-IP.FBX",
+        "Sitting_00-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Trans_Stand_To_Sitting",
+          1,
+          101
+        ],
+        [
+          "Sitting_00",
+          1,
+          120
+        ]
+      ]
+    },
+    {
+      "id": 12,
+      "label": "Tired → Sleep",
+      "category": "Proactive Moments",
+      "variant": "Settle to sleep",
+      "loop": false,
+      "action": "MyPet_12_Tired___Sleep",
+      "return_to_stand": false,
+      "frames": 530,
+      "fps": 60,
+      "sources": [
+        "Trans_Stand_To_Sitting-IP.FBX",
+        "Trans_Sitting_To_Lying-IP.FBX",
+        "Trans_Lying_to_Sleeping_V2-IP.FBX",
+        "Sleeping_V2_01-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Trans_Stand_To_Sitting",
+          1,
+          101
+        ],
+        [
+          "Trans_Sitting_To_Lying",
+          1,
+          141
+        ],
+        [
+          "Trans_Lying_to_Sleeping_V2",
+          1,
+          163
+        ],
+        [
+          "Sleeping_V2_01",
+          1,
+          101
+        ]
+      ]
+    },
+    {
+      "id": 13,
+      "label": "Peek & Check-in",
+      "category": "Proactive Moments",
+      "variant": "Short glance",
+      "loop": false,
+      "action": "MyPet_13_Peek___Check_in",
+      "return_to_stand": true,
+      "frames": 131,
+      "fps": 60,
+      "sources": [
+        "Stand_03_LookAround-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Stand_03_LookAround",
+          151,
+          281
+        ]
+      ]
+    },
+    {
+      "id": 14,
+      "label": "Special Moments",
+      "category": "Proactive Moments",
+      "variant": "Playful scratch",
+      "loop": false,
+      "action": "MyPet_14_Special_Moments",
+      "return_to_stand": true,
+      "frames": 251,
+      "fps": 60,
+      "sources": [
+        "Action_Scratching-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Action_Scratching",
+          1,
+          251
+        ]
+      ]
+    },
+    {
+      "id": 15,
+      "label": "Relaxed Stand",
+      "category": "Expanded Animalia",
+      "variant": "Soft idle variation",
+      "loop": true,
+      "action": "MyPet_15_Relaxed_Stand",
+      "return_to_stand": false,
+      "frames": 521,
+      "fps": 60,
+      "sources": [
+        "Stand_01-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Stand_01",
+          1,
+          521
+        ]
+      ]
+    },
+    {
+      "id": 16,
+      "label": "Alert Stand",
+      "category": "Expanded Animalia",
+      "variant": "Attentive idle variation",
+      "loop": true,
+      "action": "MyPet_16_Alert_Stand",
+      "return_to_stand": false,
+      "frames": 441,
+      "fps": 60,
+      "sources": [
+        "Stand_02-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Stand_02",
+          1,
+          441
+        ]
+      ]
+    },
+    {
+      "id": 17,
+      "label": "Slow Walking",
+      "category": "Expanded Animalia",
+      "variant": "Careful slow walk",
+      "loop": true,
+      "action": "MyPet_17_Slow_Walking",
+      "return_to_stand": false,
+      "frames": 101,
+      "fps": 60,
+      "sources": [
+        "Loco_WalkSlow-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Loco_WalkSlow",
+          1,
+          101
+        ]
+      ]
+    },
+    {
+      "id": 18,
+      "label": "Trotting",
+      "category": "Expanded Animalia",
+      "variant": "Medium-speed trot",
+      "loop": true,
+      "action": "MyPet_18_Trotting",
+      "return_to_stand": false,
+      "frames": 77,
+      "fps": 60,
+      "sources": [
+        "Loco_Trot-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Loco_Trot",
+          1,
+          77
+        ]
+      ]
+    },
+    {
+      "id": 19,
+      "label": "Sneaking",
+      "category": "Expanded Animalia",
+      "variant": "Low cautious movement",
+      "loop": true,
+      "action": "MyPet_19_Sneaking",
+      "return_to_stand": false,
+      "frames": 241,
+      "fps": 60,
+      "sources": [
+        "Loco_Sneak-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Loco_Sneak",
+          1,
+          241
+        ]
+      ]
+    },
+    {
+      "id": 20,
+      "label": "Turn Left 90°",
+      "category": "Expanded Animalia",
+      "variant": "In-place left turn",
+      "loop": false,
+      "action": "MyPet_20_Turn_Left_90",
+      "return_to_stand": true,
+      "frames": 141,
+      "fps": 60,
+      "sources": [
+        "Trans_TurnL90_OnSpot-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Trans_TurnL90_OnSpot",
+          1,
+          141
+        ]
+      ]
+    },
+    {
+      "id": 21,
+      "label": "Turn Right 90°",
+      "category": "Expanded Animalia",
+      "variant": "In-place right turn",
+      "loop": false,
+      "action": "MyPet_21_Turn_Right_90",
+      "return_to_stand": true,
+      "frames": 141,
+      "fps": 60,
+      "sources": [
+        "Trans_TurnR90_OnSpot-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Trans_TurnR90_OnSpot",
+          1,
+          141
+        ]
+      ]
+    },
+    {
+      "id": 22,
+      "label": "Eating",
+      "category": "Expanded Animalia",
+      "variant": "Food interaction",
+      "loop": false,
+      "action": "MyPet_22_Eating",
+      "return_to_stand": true,
+      "frames": 387,
+      "fps": 60,
+      "sources": [
+        "Eating_01-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Eating_01",
+          1,
+          387
+        ]
+      ]
+    },
+    {
+      "id": 23,
+      "label": "Drinking",
+      "category": "Expanded Animalia",
+      "variant": "Water interaction",
+      "loop": false,
+      "action": "MyPet_23_Drinking",
+      "return_to_stand": true,
+      "frames": 291,
+      "fps": 60,
+      "sources": [
+        "Drinking_01-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Drinking_01",
+          1,
+          291
+        ]
+      ]
+    },
+    {
+      "id": 24,
+      "label": "Wake & Rise",
+      "category": "Expanded Animalia",
+      "variant": "Wake, sit, then stand",
+      "loop": false,
+      "action": "MyPet_24_Wake___Rise",
+      "return_to_stand": false,
+      "frames": 478,
+      "fps": 60,
+      "sources": [
+        "Trans_Sleeping_V1_to_Sitting-IP.FBX",
+        "Trans_Sitting_To_Stand-IP.FBX",
+        "Stand_00-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Trans_Sleeping_V1_to_Sitting",
+          1,
+          301
+        ],
+        [
+          "Trans_Sitting_To_Stand",
+          1,
+          116
+        ],
+        [
+          "Stand_00",
+          1,
+          45
+        ]
+      ]
+    },
+    {
+      "id": 25,
+      "label": "Sitting Observe",
+      "category": "Rest & Posture",
+      "variant": "Upright attentive sitting",
+      "loop": true,
+      "action": "MyPet_25_Sitting_Observe",
+      "return_to_stand": false,
+      "frames": 701,
+      "fps": 60,
+      "sources": [
+        "Sitting_01-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Sitting_01",
+          1,
+          701
+        ]
+      ]
+    },
+    {
+      "id": 26,
+      "label": "Sitting Relaxed",
+      "category": "Rest & Posture",
+      "variant": "Relaxed seated idle",
+      "loop": true,
+      "action": "MyPet_26_Sitting_Relaxed",
+      "return_to_stand": false,
+      "frames": 701,
+      "fps": 60,
+      "sources": [
+        "Sitting_02-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Sitting_02",
+          1,
+          701
+        ]
+      ]
+    },
+    {
+      "id": 27,
+      "label": "Lying Awake",
+      "category": "Rest & Posture",
+      "variant": "Awake lying idle",
+      "loop": true,
+      "action": "MyPet_27_Lying_Awake",
+      "return_to_stand": false,
+      "frames": 801,
+      "fps": 60,
+      "sources": [
+        "Lying_01-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Lying_01",
+          1,
+          801
+        ]
+      ]
+    },
+    {
+      "id": 28,
+      "label": "Side Rest",
+      "category": "Rest & Posture",
+      "variant": "Relaxed side rest",
+      "loop": true,
+      "action": "MyPet_28_Side_Rest",
+      "return_to_stand": false,
+      "frames": 1151,
+      "fps": 60,
+      "sources": [
+        "Lying_02-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Lying_02",
+          1,
+          1151
+        ]
+      ]
+    },
+    {
+      "id": 29,
+      "label": "Lying To Sitting",
+      "category": "Posture Transitions",
+      "variant": "Rise from lying into sitting",
+      "loop": false,
+      "action": "MyPet_29_Lying_To_Sitting",
+      "return_to_stand": false,
+      "frames": 141,
+      "fps": 60,
+      "sources": [
+        "Trans_Lying_To_Sitting-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Trans_Lying_To_Sitting",
+          1,
+          141
+        ]
+      ]
+    },
+    {
+      "id": 30,
+      "label": "Sitting To Sleep",
+      "category": "Posture Transitions",
+      "variant": "Settle from sitting into curled sleep",
+      "loop": false,
+      "action": "MyPet_30_Sitting_To_Sleep",
+      "return_to_stand": false,
+      "frames": 201,
+      "fps": 60,
+      "sources": [
+        "Trans_Sitting_to_Sleeping_V1-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Trans_Sitting_to_Sleeping_V1",
+          1,
+          201
+        ]
+      ]
+    },
+    {
+      "id": 31,
+      "label": "Sleeping To Lying",
+      "category": "Posture Transitions",
+      "variant": "Wake softly into an awake lying pose",
+      "loop": false,
+      "action": "MyPet_31_Sleeping_To_Lying",
+      "return_to_stand": false,
+      "frames": 161,
+      "fps": 60,
+      "sources": [
+        "Trans_Sleeping_V2_to_Lying-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Trans_Sleeping_V2_to_Lying",
+          1,
+          161
+        ]
+      ]
+    },
+    {
+      "id": 32,
+      "label": "Walk Back",
+      "category": "Directional Locomotion",
+      "variant": "Cautious backward walk",
+      "loop": true,
+      "action": "MyPet_32_Walk_Back",
+      "return_to_stand": false,
+      "frames": 121,
+      "fps": 60,
+      "sources": [
+        "Loco_WalkBack-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Loco_WalkBack",
+          1,
+          121
+        ]
+      ]
+    },
+    {
+      "id": 33,
+      "label": "Slow Curve Left",
+      "category": "Directional Locomotion",
+      "variant": "Slow left-curving walk",
+      "loop": true,
+      "action": "MyPet_33_Slow_Curve_Left",
+      "return_to_stand": false,
+      "frames": 101,
+      "fps": 60,
+      "sources": [
+        "Loco_WalkSlow_L-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Loco_WalkSlow_L",
+          1,
+          101
+        ]
+      ]
+    },
+    {
+      "id": 34,
+      "label": "Slow Curve Right",
+      "category": "Directional Locomotion",
+      "variant": "Slow right-curving walk",
+      "loop": true,
+      "action": "MyPet_34_Slow_Curve_Right",
+      "return_to_stand": false,
+      "frames": 101,
+      "fps": 60,
+      "sources": [
+        "Loco_WalkSlow_R-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Loco_WalkSlow_R",
+          1,
+          101
+        ]
+      ]
+    },
+    {
+      "id": 35,
+      "label": "Walk Curve Left",
+      "category": "Directional Locomotion",
+      "variant": "Natural left-curving walk",
+      "loop": true,
+      "action": "MyPet_35_Walk_Curve_Left",
+      "return_to_stand": false,
+      "frames": 71,
+      "fps": 60,
+      "sources": [
+        "Loco_Walk_L-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Loco_Walk_L",
+          1,
+          71
+        ]
+      ]
+    },
+    {
+      "id": 36,
+      "label": "Walk Curve Right",
+      "category": "Directional Locomotion",
+      "variant": "Natural right-curving walk",
+      "loop": true,
+      "action": "MyPet_36_Walk_Curve_Right",
+      "return_to_stand": false,
+      "frames": 71,
+      "fps": 60,
+      "sources": [
+        "Loco_Walk_R-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Loco_Walk_R",
+          1,
+          71
+        ]
+      ]
+    },
+    {
+      "id": 37,
+      "label": "Trot Left",
+      "category": "Directional Locomotion",
+      "variant": "Left-curving trot",
+      "loop": true,
+      "action": "MyPet_37_Trot_Left",
+      "return_to_stand": false,
+      "frames": 39,
+      "fps": 60,
+      "sources": [
+        "Loco_Trot_L-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Loco_Trot_L",
+          1,
+          39
+        ]
+      ]
+    },
+    {
+      "id": 38,
+      "label": "Trot Right",
+      "category": "Directional Locomotion",
+      "variant": "Right-curving trot",
+      "loop": true,
+      "action": "MyPet_38_Trot_Right",
+      "return_to_stand": false,
+      "frames": 39,
+      "fps": 60,
+      "sources": [
+        "Loco_Trot_R-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Loco_Trot_R",
+          1,
+          39
+        ]
+      ]
+    },
+    {
+      "id": 39,
+      "label": "Run Left",
+      "category": "Directional Locomotion",
+      "variant": "Left-curving run",
+      "loop": true,
+      "action": "MyPet_39_Run_Left",
+      "return_to_stand": false,
+      "frames": 27,
+      "fps": 60,
+      "sources": [
+        "Loco_Run_L-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Loco_Run_L",
+          1,
+          27
+        ]
+      ]
+    },
+    {
+      "id": 40,
+      "label": "Run Right",
+      "category": "Directional Locomotion",
+      "variant": "Right-curving run",
+      "loop": true,
+      "action": "MyPet_40_Run_Right",
+      "return_to_stand": false,
+      "frames": 27,
+      "fps": 60,
+      "sources": [
+        "Loco_Run_R-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Loco_Run_R",
+          1,
+          27
+        ]
+      ]
+    },
+    {
+      "id": 41,
+      "label": "Sneak Left",
+      "category": "Directional Locomotion",
+      "variant": "Cautious left sneak",
+      "loop": true,
+      "action": "MyPet_41_Sneak_Left",
+      "return_to_stand": false,
+      "frames": 241,
+      "fps": 60,
+      "sources": [
+        "Loco_Sneak_L-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Loco_Sneak_L",
+          1,
+          241
+        ]
+      ]
+    },
+    {
+      "id": 42,
+      "label": "Sneak Right",
+      "category": "Directional Locomotion",
+      "variant": "Cautious right sneak",
+      "loop": true,
+      "action": "MyPet_42_Sneak_Right",
+      "return_to_stand": false,
+      "frames": 241,
+      "fps": 60,
+      "sources": [
+        "Loco_Sneak_R-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Loco_Sneak_R",
+          1,
+          241
+        ]
+      ]
+    },
+    {
+      "id": 43,
+      "label": "Sprint",
+      "category": "Directional Locomotion",
+      "variant": "Fast forward sprint",
+      "loop": true,
+      "action": "MyPet_43_Sprint",
+      "return_to_stand": false,
+      "frames": 45,
+      "fps": 60,
+      "sources": [
+        "Loco_Sprint-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Loco_Sprint",
+          1,
+          45
+        ]
+      ]
+    },
+    {
+      "id": 44,
+      "label": "Sprint Left",
+      "category": "Directional Locomotion",
+      "variant": "Fast left-curving sprint",
+      "loop": true,
+      "action": "MyPet_44_Sprint_Left",
+      "return_to_stand": false,
+      "frames": 23,
+      "fps": 60,
+      "sources": [
+        "Loco_Sprint_L-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Loco_Sprint_L",
+          1,
+          23
+        ]
+      ]
+    },
+    {
+      "id": 45,
+      "label": "Sprint Right",
+      "category": "Directional Locomotion",
+      "variant": "Fast right-curving sprint",
+      "loop": true,
+      "action": "MyPet_45_Sprint_Right",
+      "return_to_stand": false,
+      "frames": 23,
+      "fps": 60,
+      "sources": [
+        "Loco_Sprint_R-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Loco_Sprint_R",
+          1,
+          23
+        ]
+      ]
+    },
+    {
+      "id": 46,
+      "label": "Moving Turn Left",
+      "category": "Directional Locomotion",
+      "variant": "Traveling left turn",
+      "loop": false,
+      "action": "MyPet_46_Moving_Turn_Left",
+      "return_to_stand": true,
+      "frames": 163,
+      "fps": 60,
+      "sources": [
+        "Trans_Turn_L90-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Trans_Turn_L90",
+          1,
+          163
+        ]
+      ]
+    },
+    {
+      "id": 47,
+      "label": "Moving Turn Right",
+      "category": "Directional Locomotion",
+      "variant": "Traveling right turn",
+      "loop": false,
+      "action": "MyPet_47_Moving_Turn_Right",
+      "return_to_stand": true,
+      "frames": 163,
+      "fps": 60,
+      "sources": [
+        "Trans_Turn_R90-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Trans_Turn_R90",
+          1,
+          163
+        ]
+      ]
+    },
+    {
+      "id": 48,
+      "label": "Jump Up",
+      "category": "Spatial Jumps",
+      "variant": "Jump onto a higher surface",
+      "loop": false,
+      "action": "MyPet_48_Jump_Up",
+      "return_to_stand": true,
+      "frames": 141,
+      "fps": 60,
+      "sources": [
+        "Jump_Up-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Jump_Up",
+          1,
+          141
+        ]
+      ]
+    },
+    {
+      "id": 49,
+      "label": "Jump Down",
+      "category": "Spatial Jumps",
+      "variant": "Jump down from a surface",
+      "loop": false,
+      "action": "MyPet_49_Jump_Down",
+      "return_to_stand": true,
+      "frames": 156,
+      "fps": 60,
+      "sources": [
+        "Jump_Down-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Jump_Down",
+          1,
+          156
+        ]
+      ]
+    },
+    {
+      "id": 50,
+      "label": "Running Jump",
+      "category": "Spatial Jumps",
+      "variant": "Jump while running",
+      "loop": false,
+      "action": "MyPet_50_Running_Jump",
+      "return_to_stand": true,
+      "frames": 64,
+      "fps": 60,
+      "sources": [
+        "Jump_Run-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Jump_Run",
+          1,
+          64
+        ]
+      ]
+    },
+    {
+      "id": 51,
+      "label": "Trotting Jump",
+      "category": "Spatial Jumps",
+      "variant": "Jump while trotting",
+      "loop": false,
+      "action": "MyPet_51_Trotting_Jump",
+      "return_to_stand": true,
+      "frames": 74,
+      "fps": 60,
+      "sources": [
+        "Jump_Trot-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Jump_Trot",
+          1,
+          74
+        ]
+      ]
+    },
+    {
+      "id": 52,
+      "label": "Long Jump",
+      "category": "Spatial Jumps",
+      "variant": "Start, airborne loop and landing sequence",
+      "loop": false,
+      "action": "MyPet_52_Long_Jump",
+      "return_to_stand": true,
+      "frames": 169,
+      "fps": 60,
+      "sources": [
+        "JumpX_Start-IP.FBX",
+        "JumpX_Loop-IP.FBX",
+        "JumpX_End-IP.FBX"
+      ],
+      "segments": [
+        [
+          "JumpX_Start",
+          1,
+          36
+        ],
+        [
+          "JumpX_Loop",
+          36,
+          101
+        ],
+        [
+          "JumpX_End",
+          101,
+          151
+        ]
+      ]
+    },
+    {
+      "id": 53,
+      "label": "Eating Alternate",
+      "category": "Daily Care",
+      "variant": "Alternate ground-level eating",
+      "loop": true,
+      "action": "MyPet_53_Eating_Alternate",
+      "return_to_stand": false,
+      "frames": 373,
+      "fps": 60,
+      "sources": [
+        "Eating_02-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Eating_02",
+          1,
+          373
+        ]
+      ]
+    },
+    {
+      "id": 54,
+      "label": "Standing Eat One",
+      "category": "Daily Care",
+      "variant": "First standing food interaction",
+      "loop": false,
+      "action": "MyPet_54_Standing_Eat_One",
+      "return_to_stand": true,
+      "frames": 387,
+      "fps": 60,
+      "sources": [
+        "Stand_Eating_01-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Stand_Eating_01",
+          1,
+          387
+        ]
+      ]
+    },
+    {
+      "id": 55,
+      "label": "Standing Eat Two",
+      "category": "Daily Care",
+      "variant": "Second standing food interaction",
+      "loop": false,
+      "action": "MyPet_55_Standing_Eat_Two",
+      "return_to_stand": true,
+      "frames": 373,
+      "fps": 60,
+      "sources": [
+        "Stand_Eating_02-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Stand_Eating_02",
+          1,
+          373
+        ]
+      ]
+    },
+    {
+      "id": 56,
+      "label": "Standing Drink",
+      "category": "Daily Care",
+      "variant": "Standing water interaction",
+      "loop": false,
+      "action": "MyPet_56_Standing_Drink",
+      "return_to_stand": true,
+      "frames": 291,
+      "fps": 60,
+      "sources": [
+        "Stand_Drinking_01-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Stand_Drinking_01",
+          1,
+          291
+        ]
+      ]
+    },
+    {
+      "id": 57,
+      "label": "Urinating",
+      "category": "Daily Care",
+      "variant": "Natural elimination behavior",
+      "loop": false,
+      "action": "MyPet_57_Urinating",
+      "return_to_stand": true,
+      "frames": 781,
+      "fps": 60,
+      "sources": [
+        "Action_Urinating-IP.FBX"
+      ],
+      "segments": [
+        [
+          "Action_Urinating",
+          1,
+          781
+        ]
+      ]
+    }
+  ],
+  "known_limitation": "Original generated mesh has open seams; neck topology was not rebuilt."
+}

@@ -1,0 +1,17 @@
+name: Prototype checks
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: node tools/test_prototype.js
+      - run: python -m unittest discover -s tools -p 'test_mypet_live_audio.py'
+      - run: python -m unittest discover -s tools -p 'test_pet_gateway_decisions.py'
+      - run: python -m unittest discover -s tools -p 'test_mypet_camera_bridge.py'

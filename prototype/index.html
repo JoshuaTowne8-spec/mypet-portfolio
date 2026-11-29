@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="MyPet 用户端可交互 HTML 原型" />
+  <title>MyPet · 用户端交互原型</title>
+    <link rel="stylesheet" href="./styles.css?v=20261023-activity-questionnaire" />
+</head>
+<body>
+  <main class="prototype-shell">
+    <section class="preview-area" aria-label="移动端原型预览">
+      <div class="prototype-heading">
+        <div>
+          <p class="eyebrow">INTERACTIVE HTML PROTOTYPE</p>
+          <h1>MyPet 用户端</h1>
+        </div>
+        <button class="text-button" type="button" data-action="toggle-debug">隐藏调试面板</button>
+      </div>
+
+      <div class="phone-frame">
+        <div class="phone-speaker" aria-hidden="true"></div>
+        <div id="app" class="phone-screen" aria-live="polite"></div>
+      </div>
+
+    </section>
+
+    <aside id="debug-panel" class="debug-panel" aria-label="原型调试导航">
+      <div class="debug-header">
+        <div>
+          <p class="eyebrow">DEBUG ROUTER</p>
+          <h2>界面跳转</h2>
+        </div>
+        <span class="status-dot"><i></i>可调试</span>
+      </div>
+
+      <section class="route-status">
+        <span>当前页面</span>
+        <strong id="current-page">—</strong>
+        <code id="current-route">#/</code>
+      </section>
+
+      <div class="debug-actions">
+        <button type="button" class="secondary-button" data-action="back">← 返回</button>
+        <button type="button" class="secondary-button" data-action="reset">重置原型</button>
+      </div>
+
+      <nav id="route-list" class="route-list" aria-label="全部原型页面"></nav>
+
+      <section class="debug-help">
+        <h3>调试方法</h3>
+        <ol>
+          <li>点击手机内按钮体验正常流程。</li>
+          <li>使用本面板直接打开任意页面。</li>
+          <li>复制地址栏中的 Hash，可分享指定页面。</li>
+        </ol>
+      </section>
+    </aside>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="./app.js?v=20261023-activity-questionnaire"></script>
+</body>
+</html>
